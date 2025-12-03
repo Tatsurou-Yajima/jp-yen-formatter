@@ -10,13 +10,13 @@ class Converter
     public static function convert(int $number, string $unit, ?int $decimals = null): string
     {
         $unitMap = [
-            '千'   => 1000,
-            '万'   => 10000,
+            '千' => 1000,
+            '万' => 10000,
             '百万' => 1000000,
-            '億'   => 100000000,
+            '億' => 100000000,
         ];
 
-        if (!isset($unitMap[$unit])) {
+        if (! isset($unitMap[$unit])) {
             return $number . $unit;
         }
 
